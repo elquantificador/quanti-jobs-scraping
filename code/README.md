@@ -1,14 +1,20 @@
-# Code
+# Código
 
-## Purpose
-Contiene el codigo reproducible del proyecto, separado entre construccion de muestra y analisis.
+## Propósito
 
-## Contents
-- `cleaning/`: scripts que transforman los cortes de entrada en datasets analiticos.
-- `analysis/`: scripts que producen tablas, figuras y objetos resumen.
+Todo el código que produce los resultados del artículo, en el orden en que
+lo corre `MASTER.R`.
 
-## Naming Convention
-Los scripts usan prefijos numericos para marcar el orden de ejecucion.
+## Contenido
 
-## Dependencies
-Se ejecutan desde `MASTER.R` en la raiz del repositorio.
+- `cleaning/`: construcción de la muestra a partir de los cortes crudos.
+- `analysis/`: tablas, figuras y objetos resumen.
+- `setup/`: herramientas fuera del pipeline (estilo y lint).
+
+## Convención de nombres
+
+`NN_verbo_descripcion.R`, con el número de orden de ejecución.
+
+## Dependencias
+
+Los scripts no instalan paquetes: usan `library()` al inicio.

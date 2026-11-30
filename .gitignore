@@ -1,17 +1,25 @@
+# RStudio y R
 .Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+Rplots.pdf
 
+# Datos: se regeneran con MASTER.R y se documentan en documentation/.
+# Los cortes crudos de ofertas no se publican (ver DATA-NOTICE.md).
+data/raw/*
 data/intermediate/*
 data/final/*
-data/raw/*
 !data/raw/README.md
 !data/intermediate/README.md
 !data/final/README.md
 
-# Renders del borrador: se regeneran desde las fuentes
-final_version/index.html
-borrador_articulo_quantificador.html
-*_files/
+# Renders de borradores archivados: se regeneran desde las fuentes
+documentation/archive/final_version/index.html
+documentation/archive/borrador_articulo_quantificador.html
+documentation/archive/**/*_files/
 .quarto/
+
+# Intermedios del PDF del artículo. El PDF final, outputs/pdf/, se versiona.
+code/pdf/build/
+code/pdf/__pycache__/

@@ -1,13 +1,16 @@
-# Documentation
+# Documentación
 
-## Purpose
-Guarda notas metodologicas y documentacion que ayudan a interpretar el analisis.
+## Propósito
 
-## Contents
-Este folder servira para notas de decisiones analiticas, criterios del universo y apoyo al articulo.
+Reúne lo que explica el artículo sin ser dato ni código.
 
-## Naming Convention
-Usar nombres descriptivos y fechados cuando se agreguen minutas o notas.
+## Contenido
 
-## Dependencies
-Complementa el codigo y los outputs, pero no reemplaza pasos reproducibles.
+- `ficha.md`: datos propios del artículo (título, autoría, fuentes, estado).
+- `fuentes.csv`: manifiesto de fuentes con el archivo que espera cada script.
+- `archive/`: borradores y versiones anteriores del artículo, sin cambios.
+- `codebooks/` y `dictionaries/`: libros de códigos y diccionarios.
+
+## Convención de nombres
+
+Archivos en `snake_case`. Los borradores archivados conservan su nombre.

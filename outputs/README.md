@@ -1,15 +1,14 @@
 # Outputs
 
-## Purpose
-Agrupa las salidas del analisis reproducible: figuras, tablas y objetos resumen.
+## Propósito
 
-## Contents
-- `figures/`: graficos exportados.
-- `tables/`: tablas CSV listas para usar en el articulo.
-- `mercado_datos_resumen.rds`: objeto consolidado con resultados.
+Todo lo que produce el código.
 
-## Naming Convention
-Las figuras y tablas usan nombres descriptivos del hallazgo o bloque analitico.
+## Contenido
 
-## Dependencies
-Se escriben desde `code/analysis/01_market_tools_outputs.R`.
+- `graphs/` y `tables/`: figuras y tablas del análisis.
+- `pdf/`: PDF del artículo publicado (ver `pdf/README.md`).
+
+## Convención de nombres
+
+`snake_case`, con el tema o la fuente.

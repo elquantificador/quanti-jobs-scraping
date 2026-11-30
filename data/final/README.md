@@ -11,4 +11,4 @@ Contiene los datasets listos para el analisis descriptivo del mercado laboral.
 Los nombres distinguen la muestra completa del universo y la submuestra con habilidades declaradas.
 
 ## Dependencies
-Se generan en `code/cleaning/01_build_analysis_sample.R` y se leen desde `code/analysis/01_market_tools_outputs.R`.
+Se generan en `code/cleaning/01_build_analysis_sample.R` y se leen desde `code/analysis/01_describe_market_tools.R`.

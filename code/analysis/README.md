@@ -4,7 +4,7 @@
 Genera los resultados descriptivos y los artefactos que alimentan el articulo.
 
 ## Contents
-- `01_market_tools_outputs.R`: produce tablas, figuras y el resumen serializado del analisis.
+- `01_describe_market_tools.R`: produce tablas, figuras y el resumen serializado del analisis.
 
 ## Naming Convention
 Los nombres empiezan con un prefijo numerico y luego resumen el tema del output.

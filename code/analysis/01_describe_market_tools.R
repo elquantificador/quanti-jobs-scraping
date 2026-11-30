@@ -5,9 +5,9 @@
 #          de datos en Ecuador a partir de la muestra final.
 # Inputs:  data/final/ofertas_universo_analitico.csv,
 #          data/final/ofertas_con_habilidades.csv
-# Outputs: outputs/figures/*.png, outputs/figures/*.svg, outputs/tables/*.csv,
-#          outputs/mercado_datos_resumen.rds,
-#          final_version/images/grafico*.png, final_version/images/grafico*.svg
+# Outputs: outputs/graphs/*.png, outputs/graphs/*.svg, outputs/tables/*.csv,
+#          outputs/tables/mercado_datos_resumen.rds,
+#          outputs/graphs/grafico*.png, outputs/graphs/grafico*.svg
 # ============================================================
 
 # 0. Setup ----
@@ -24,9 +24,9 @@ library(svglite)
 # set.seed(42)
 
 final_dir <- file.path("data", "final")
-figures_dir <- file.path("outputs", "figures")
+figures_dir <- file.path("outputs", "graphs")
 tables_dir <- file.path("outputs", "tables")
-article_images_dir <- file.path("final_version", "images")
+article_images_dir <- file.path("outputs", "graphs")
 
 dir.create(figures_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(tables_dir, recursive = TRUE, showWarnings = FALSE)
@@ -426,7 +426,7 @@ resumen_mercado_datos <- list(
   embudo_muestra = embudo_muestra
 )
 
-saveRDS(resumen_mercado_datos, file.path("outputs", "mercado_datos_resumen.rds"))
+saveRDS(resumen_mercado_datos, file.path("outputs", "tables", "mercado_datos_resumen.rds"))
 
 # 7. Sync article bundle ----
 file.copy(
