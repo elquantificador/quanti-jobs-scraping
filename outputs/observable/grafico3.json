@@ -1,0 +1,65 @@
+{
+  "id": "empleadores-2026-grafico3",
+  "kind": "bar",
+  "config": {
+    "x": "habilidad",
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "y_format": "percent_points",
+    "palette": {
+      "KPIs": "#A94442",
+      "Bases de Datos": "#6FA8DC",
+      "ERP": "#6FA8DC",
+      "Dashboards": "#6FA8DC",
+      "Business Intelligence": "#6FA8DC"
+    },
+    "tip_fields": [
+      {
+        "field": "habilidad",
+        "label": "Habilidad"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Ofertas",
+        "format": "percent_points"
+      },
+      {
+        "field": "n_ofertas",
+        "label": "Número de ofertas"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "habilidad": "KPIs",
+      "n_ofertas": 118,
+      "etiqueta": "26%",
+      "porcentaje": 25.8
+    },
+    {
+      "habilidad": "Bases de Datos",
+      "n_ofertas": 95,
+      "etiqueta": "21%",
+      "porcentaje": 20.8
+    },
+    {
+      "habilidad": "ERP",
+      "n_ofertas": 80,
+      "etiqueta": "18%",
+      "porcentaje": 17.5
+    },
+    {
+      "habilidad": "Dashboards",
+      "n_ofertas": 65,
+      "etiqueta": "14%",
+      "porcentaje": 14.2
+    },
+    {
+      "habilidad": "Business Intelligence",
+      "n_ofertas": 47,
+      "etiqueta": "10%",
+      "porcentaje": 10.3
+    }
+  ]
+}

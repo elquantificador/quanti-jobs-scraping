@@ -1,0 +1,65 @@
+{
+  "id": "empleadores-2026-grafico2",
+  "kind": "bar",
+  "config": {
+    "x": "habilidad",
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "y_format": "percent_points",
+    "palette": {
+      "Excel": "#A94442",
+      "Power BI": "#6FA8DC",
+      "SQL": "#6FA8DC",
+      "SAP": "#6FA8DC",
+      "Python": "#6FA8DC"
+    },
+    "tip_fields": [
+      {
+        "field": "habilidad",
+        "label": "Habilidad"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Ofertas",
+        "format": "percent_points"
+      },
+      {
+        "field": "n_ofertas",
+        "label": "Número de ofertas"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "habilidad": "Excel",
+      "n_ofertas": 319,
+      "etiqueta": "70%",
+      "porcentaje": 69.8
+    },
+    {
+      "habilidad": "Power BI",
+      "n_ofertas": 116,
+      "etiqueta": "25%",
+      "porcentaje": 25.4
+    },
+    {
+      "habilidad": "SQL",
+      "n_ofertas": 72,
+      "etiqueta": "16%",
+      "porcentaje": 15.8
+    },
+    {
+      "habilidad": "SAP",
+      "n_ofertas": 50,
+      "etiqueta": "11%",
+      "porcentaje": 10.9
+    },
+    {
+      "habilidad": "Python",
+      "n_ofertas": 29,
+      "etiqueta": "6%",
+      "porcentaje": 6.3
+    }
+  ]
+}

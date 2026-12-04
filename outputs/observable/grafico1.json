@@ -1,0 +1,71 @@
+{
+  "id": "empleadores-2026-grafico1",
+  "kind": "horizontal-bar",
+  "config": {
+    "category": "familia",
+    "series": "familia",
+    "category_order": ["Adyacente a datos", "Analista de datos / BI", "TI / software", "Ingeniería de datos", "Ciencia de datos / ML"],
+    "value": "n_ofertas",
+    "label": "etiqueta",
+    "label_offset": 6,
+    "x_domain": [0, 520],
+    "margin_left": 140,
+    "x_ticks_compact": 3,
+    "hide_legend": true,
+    "palette": {
+      "Adyacente a datos": "#A94442",
+      "Analista de datos / BI": "#6FA8DC",
+      "TI / software": "#6FA8DC",
+      "Ingeniería de datos": "#6FA8DC",
+      "Ciencia de datos / ML": "#6FA8DC"
+    },
+    "tip_fields": [
+      {
+        "field": "familia",
+        "label": "Familia"
+      },
+      {
+        "field": "n_ofertas",
+        "label": "Ofertas"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Parte del universo analítico",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "familia": "Adyacente a datos",
+      "n_ofertas": 464,
+      "porcentaje": 88.7,
+      "etiqueta": "464"
+    },
+    {
+      "familia": "Analista de datos / BI",
+      "n_ofertas": 34,
+      "porcentaje": 6.5,
+      "etiqueta": "34"
+    },
+    {
+      "familia": "TI / software",
+      "n_ofertas": 17,
+      "porcentaje": 3.3,
+      "etiqueta": "17"
+    },
+    {
+      "familia": "Ingeniería de datos",
+      "n_ofertas": 4,
+      "porcentaje": 0.8,
+      "etiqueta": "4"
+    },
+    {
+      "familia": "Ciencia de datos / ML",
+      "n_ofertas": 4,
+      "porcentaje": 0.8,
+      "etiqueta": "4"
+    }
+  ]
+}
