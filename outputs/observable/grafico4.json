@@ -1,0 +1,86 @@
+{
+  "id": "empleadores-2026-grafico4",
+  "kind": "horizontal-bar",
+  "config": {
+    "category": "habilidad",
+    "series": "habilidad",
+    "category_order": ["Organización", "Comunicación", "Planificación", "Proactividad", "Trabajo en equipo", "Atención al detalle", "Pensamiento analítico"],
+    "value": "porcentaje",
+    "value_format": "percent_points",
+    "label": "etiqueta",
+    "label_offset": 0.8,
+    "x_domain": [0, 55],
+    "margin_left": 140,
+    "x_ticks_compact": 3,
+    "hide_legend": true,
+    "palette": {
+      "Organización": "#A94442",
+      "Comunicación": "#6FA8DC",
+      "Planificación": "#6FA8DC",
+      "Proactividad": "#6FA8DC",
+      "Trabajo en equipo": "#6FA8DC",
+      "Atención al detalle": "#6FA8DC",
+      "Pensamiento analítico": "#6FA8DC"
+    },
+    "tip_fields": [
+      {
+        "field": "habilidad",
+        "label": "Habilidad"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Ofertas",
+        "format": "percent_points"
+      },
+      {
+        "field": "n_ofertas",
+        "label": "Número de ofertas"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "habilidad": "Organización",
+      "n_ofertas": 246,
+      "etiqueta": "47%",
+      "porcentaje": 47
+    },
+    {
+      "habilidad": "Comunicación",
+      "n_ofertas": 188,
+      "etiqueta": "36%",
+      "porcentaje": 35.9
+    },
+    {
+      "habilidad": "Planificación",
+      "n_ofertas": 123,
+      "etiqueta": "24%",
+      "porcentaje": 23.5
+    },
+    {
+      "habilidad": "Proactividad",
+      "n_ofertas": 108,
+      "etiqueta": "21%",
+      "porcentaje": 20.7
+    },
+    {
+      "habilidad": "Trabajo en equipo",
+      "n_ofertas": 103,
+      "etiqueta": "20%",
+      "porcentaje": 19.7
+    },
+    {
+      "habilidad": "Atención al detalle",
+      "n_ofertas": 97,
+      "etiqueta": "19%",
+      "porcentaje": 18.5
+    },
+    {
+      "habilidad": "Pensamiento analítico",
+      "n_ofertas": 94,
+      "etiqueta": "18%",
+      "porcentaje": 18
+    }
+  ]
+}

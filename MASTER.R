@@ -15,7 +15,8 @@ library(purrr)
 
 pipeline_scripts <- c(
   "code/cleaning/01_build_analysis_sample.R",
-  "code/analysis/01_describe_market_tools.R"
+  "code/analysis/01_describe_market_tools.R",
+  "code/analysis/02_export_observable_json.R"
 )
 
 # 1. Run the pipeline ----
